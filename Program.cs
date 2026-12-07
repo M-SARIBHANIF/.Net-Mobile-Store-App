@@ -2,6 +2,7 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using MobileShop.Data;
 using MobileShop.Models;
+using MobileShop.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -40,6 +41,8 @@ builder.Services.AddSession(options =>
     options.Cookie.HttpOnly = true;
     options.Cookie.IsEssential = true;
 });
+
+builder.Services.AddScoped<IProductService, MobileShop.Services.ProductService>();
 
 // AutoMapper
 builder.Services.AddAutoMapper(typeof(Program));
