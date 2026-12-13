@@ -1,5 +1,13 @@
 wwwroot\css\site.css
 wwwroot\favicon.ico
+wwwroot\Images\Products\galaxy-a54.jpg
+wwwroot\Images\Products\galaxy-s24-ultra.jpg
+wwwroot\Images\Products\iphone-15-pro-max.jpg
+wwwroot\Images\Products\iphone-15.webp
+wwwroot\Images\Products\oneplus-12.jpg
+wwwroot\Images\Products\pixel-8-pro.jpg
+wwwroot\Images\Products\realme-gt5-pro.jpg
+wwwroot\Images\Products\xiaomi-14-ultra.jpg
 wwwroot\js\site.js
 wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
 wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
